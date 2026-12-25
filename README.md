@@ -1,50 +1,33 @@
 Kiwara
 
 <p align="center">
-  <samp>BUILDING THINGS ON THE INTERNET.</samp>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=190&section=header&text=kiwara&fontSize=76&fontColor=E6EDF3&fontAlignY=48&desc=developer%20in%20progress&descSize=13&descAlignY=72&descColor=8B949E" width="100%" />
 </p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3&section=header" width="100%" />
-</p>"whoami"
+  <code>web development</code> &nbsp; <code>experiments</code> &nbsp; <code>side projects</code>
+</p>/ about
 
-I'm Kiwara — a self-taught developer who enjoys building websites, experimenting with code, and turning random ideas into actual projects.
+I build websites, experiment with code, and learn by making things.
 
-Currently exploring full-stack development, UI design, and backend systems.
+Currently focused on web development and exploring the full stack.
 
-const kiwara = {
-  interests: ["Web Development", "UI Design", "Anime", "Gaming"],
-  tools: ["HTML", "CSS", "JavaScript", "Next.js", "Node.js"],
-  workflow: ["Build", "Break", "Fix", "Repeat"],
-  status: "Still learning."
-};
+/ projects
 
-"selected projects"
+Name| What it is
+"reelori ↗" (https://reelori.vercel.app/)| Anime streaming website
+"kuvora ↗" (https://kuvora.vercel.app/)| Music website
 
-Project| Description
-"Reelori" (https://reelori.vercel.app/)| Anime streaming website
-"Kuvora" (https://kuvora.vercel.app/)| Music website
-"Everyday Tools" (https://everyday-tools-coral.vercel.app/)| Collection of useful web tools
-KuroStream| Anime streaming project — in development
-
-"tech stack"
+/ stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,nodejs,supabase,vercel,github,git" />
-</p>"currently learning"
+  <img src="https://skillicons.dev/icons?i=html,css,js,nextjs,nodejs,supabase,git,github,vercel" />
+</p>/ status
 
-- Full-stack development
-- Backend architecture
-- Database management
-- Better UI/UX design
-
-"a little more"
-
-- Anime watcher.
-- Casual gamer.
-- Likes building weird ideas.
-- Not an expert. Just building.
-
----
+learning       full-stack development
+building       personal projects
+exploring      UI / backend / databases
 
 <p align="center">
-  <samp>LESS TALK. MORE BUILD.</samp>
+  <img src="https://github-readme-stats.vercel.app/api?username=kiwara404&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF" width="90%" />
+</p><p align="center">
+  <sub>© kiwara404</sub>
 </p> 
