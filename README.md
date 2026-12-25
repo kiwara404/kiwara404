@@ -1,47 +1,37 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=350&height=50&lines=kiwara404;web+developer;building+digital+things" />WEB DEVELOPER · INDONESIA
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=360&height=60&lines=kiwara404;web+developer;building+things" />WEB DEVELOPER · INDONESIA
 
 </div>---
 
-"about_me"
+about
 
-I'm Kiwara. I build websites and experiment with software, design, and new ideas.
+I'm Kiwara. I build websites, explore software, and learn by shipping personal projects.
 
 const kiwara = {
   focus: "full-stack development",
-  interests: ["web", "design", "anime", "gaming"],
-  status: "building & learning"
+  interests: ["web", "UI/UX", "anime", "gaming"],
+  status: "learning by building"
 };
 
-"featured_projects"
+projects
 
-01 — Reelori
+- "Reelori" (https://reelori.vercel.app/) — anime streaming website.
+- "Kuvora" (https://kuvora.vercel.app/) — music web experience.
 
-Anime streaming website.
+tech stack
 
-"Open project ↗" (https://reelori.vercel.app/)
-
-02 — Kuvora
-
-Music web experience.
-
-"Open project ↗" (https://kuvora.vercel.app/)
-
-"tech_stack"
-
-<p align="center">
+<div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,nextjs,nodejs,supabase,git,github,vercel&theme=dark" />
-</p>"github_statistics"
+</div>github stats
 
-<p align="center">
+<div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=kiwara404&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="100%" />
-</p><p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiwara404&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" width="100%" />
-</p>"contribution_activity"
+</div>contribution snake
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kiwara404&bg_color=0d1117&color=39d353&line=238636&point=39d353&area=true&hide_border=true" width="100%" />
-</p>---
+<div align="center">
+<img src="https://raw.githubusercontent.com/kiwara404/kiwara404/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer" width="100%" />"KIWARA404" · "END OF FILE"
-
-</div> 
+<div align="center">
+<sub>KIWARA404 · BUILT IN PUBLIC</sub>
+</div>
