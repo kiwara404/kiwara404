@@ -1,23 +1,50 @@
-# Hi 👋, I'm Kiwara
+Kiwara
 
-### A budding Html developer
+<p align="center">
+  <samp>BUILDING THINGS ON THE INTERNET.</samp>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=3&section=header" width="100%" />
+</p>"whoami"
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kiwara404" alt="kiwara404" /></a> </p>
+I'm Kiwara — a self-taught developer who enjoys building websites, experimenting with code, and turning random ideas into actual projects.
 
-- 💬 Ask me about **Node.js**
+Currently exploring full-stack development, UI design, and backend systems.
 
-- ⚡ Fun fact **I think im funny**
+const kiwara = {
+  interests: ["Web Development", "UI Design", "Anime", "Gaming"],
+  tools: ["HTML", "CSS", "JavaScript", "Next.js", "Node.js"],
+  workflow: ["Build", "Break", "Fix", "Repeat"],
+  status: "Still learning."
+};
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/kiwara404" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="kiwara404" height="30" width="40" /></a>
-</p>
+"selected projects"
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
+Project| Description
+"Reelori" (https://reelori.vercel.app/)| Anime streaming website
+"Kuvora" (https://kuvora.vercel.app/)| Music website
+"Everyday Tools" (https://everyday-tools-coral.vercel.app/)| Collection of useful web tools
+KuroStream| Anime streaming project — in development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kiwara404&show_icons=true&locale=en&layout=compact" alt="kiwara404" /></p>
+"tech stack"
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kiwara404&show_icons=true&locale=en" alt="kiwara404" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,nodejs,supabase,vercel,github,git" />
+</p>"currently learning"
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kiwara404&" alt="kiwara404" /></p> 
+- Full-stack development
+- Backend architecture
+- Database management
+- Better UI/UX design
+
+"a little more"
+
+- Anime watcher.
+- Casual gamer.
+- Likes building weird ideas.
+- Not an expert. Just building.
+
+---
+
+<p align="center">
+  <samp>LESS TALK. MORE BUILD.</samp>
+</p> 
