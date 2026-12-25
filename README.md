@@ -13,8 +13,8 @@ Currently focused on web development and exploring the full stack.
 / projects
 
 Name| What it is
-"reelori ↗" (https://reelori.vercel.app/)| Anime streaming website
-"kuvora ↗" (https://kuvora.vercel.app/)| Music website
+"reelori ↗" (https://reelori.vercel.app) | Anime streaming website
+"kuvora ↗" (https://kuvora.vercel.app) | Music website
 
 / stack
 
